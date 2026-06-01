@@ -1,0 +1,141 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f5f7fa;
+    color:#333;
+    line-height:1.6;
+}
+
+/* Header */
+
+header{
+    background:#1f2937;
+    color:white;
+    text-align:center;
+    padding:70px 20px;
+}
+
+.profile-pic{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    border:5px solid white;
+    object-fit:cover;
+    margin-bottom:20px;
+}
+
+header h1{
+    font-size:50px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:20px;
+    margin-bottom:20px;
+}
+
+/* Button */
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:white;
+    color:#1f2937;
+    text-decoration:none;
+    font-weight:bold;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+/* Sections */
+
+section{
+    width:80%;
+    margin:30px auto;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+h2{
+    color:#2563eb;
+    margin-bottom:15px;
+    font-size:32px;
+}
+
+h3{
+    margin-top:15px;
+    margin-bottom:10px;
+}
+
+ul{
+    padding-left:25px;
+}
+
+/* Project Cards */
+
+.project-card{
+    background:#f8fafc;
+    border-left:5px solid #2563eb;
+    padding:20px;
+    margin-top:15px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-5px);
+}
+
+/* Links */
+
+a{
+    color:#2563eb;
+    text-decoration:none;
+}
+
+a:hover{
+    text-decoration:underline;
+}
+
+/* Footer */
+
+footer{
+    text-align:center;
+    background:#1f2937;
+    color:white;
+    padding:20px;
+    margin-top:30px;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+    section{
+        width:95%;
+    }
+
+    header h1{
+        font-size:36px;
+    }
+
+    .profile-pic{
+        width:140px;
+        height:140px;
+    }
+}
